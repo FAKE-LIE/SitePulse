@@ -15,7 +15,7 @@
 
 ## ⬇️ 下载安装
 
-前往 [Releases 页面](https://github.com/FAKE-LIE/SitePulse/releases/latest) 下载最新的 `站脉监测-v1.0.0.apk`，在 Android 7.0 及以上手机直接安装即可。
+前往 [Releases 页面](https://github.com/FAKE-LIE/SitePulse/releases/latest) 下载最新的 `SitePulse-v1.0.0-zh-CN.apk`，在 Android 7.0 及以上手机直接安装即可。
 
 > 注：当前发布包使用 Debug 签名打包，方便直接侧载体验；如需正式上架或长期自用，可克隆源码后使用自己的 Keystore 重新签名构建。
 
